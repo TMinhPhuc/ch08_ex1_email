@@ -1,0 +1,55 @@
+@charset "UTF-8";
+* {
+	margin: 0px;
+}
+
+form {
+	margin: 20px 0px;
+	margin-bottom: 0px;
+}
+
+input {
+	width: 280px;
+}
+
+p {
+	color: gray;
+}
+
+button {
+	background: black;
+	padding: 10px;
+	color: white;
+	border: none;
+	margin-top: 10px;
+	border-radius: 10px;
+	margin-left: auto;
+}
+
+.container {
+	display: flex;
+	flex-direction: column;
+	width: fit-content;
+	height: fit-content;
+	background-color: #FCFCFC;
+	padding: 20px 30px;
+	border: 2px solid gray;
+	border-radius: 20px;	
+	margin: 10px;
+}
+
+.input_group {
+	display: flex;
+	justify-content: space-between;
+	padding: 5px 0px;
+}
+
+.footer {
+	display: flex;
+	justify-content: flex-end;
+	margin-top: 10px;
+}
+
+.message {
+	color: #6c757d;
+}

@@ -1,0 +1,49 @@
+@charset "UTF-8";
+* {
+	margin: 0px;
+}
+
+input {
+	border: none;
+	height: 25px;
+}
+
+button {
+	background: black;
+	padding: 10px;
+	color: white;
+	border: none;
+	margin-top: 10px;
+	border-radius: 10px;
+	margin-left: auto;
+}
+
+.container {
+	background-color: #FCFCFC;
+	border: 1px solid gray;
+	border-radius: 20px;
+	padding: 30px;
+	width: fit-content;
+	margin: 20px;
+}
+
+.infor_container {
+	margin: 10px 0px;
+}
+
+.infor_item {
+	display: flex;
+	flex-direction: column;
+	width: 300px;
+	border-bottom: 1px solid gray;
+	margin: 20px 0px;
+}
+
+p {
+	color: gray;
+	margin-bottom: 10px;
+}
+
+label {
+	color: gray;
+}
